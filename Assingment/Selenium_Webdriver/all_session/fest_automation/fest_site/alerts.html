@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YourFest - Alerts</title>
+</head>
+<body>
+
+    <h1>YourFest Registration</h1>
+
+    <button id="btn_alert" onclick="alert('Registration saved')">
+        Save Registration
+    </button>
+
+    <br><br>
+
+    <button id="btn_confirm"
+        onclick="document.getElementById('result').innerText =
+        confirm('Cancel your registration?') ? 'Cancelled' : 'Kept'">
+        Confirm Registration
+    </button>
+
+    <br><br>
+
+    <button id="btn_prompt"
+        onclick="var r = prompt('Enter your roll number');
+        document.getElementById('result').innerText = 'Roll: ' + r">
+        Enter Roll Number
+    </button>
+
+    <p id="result"></p>
+
+</body>
+</html>

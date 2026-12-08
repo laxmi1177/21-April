@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Society Receipt</title>
+</head>
+<body>
+
+    <h1>Society Maintenance Receipt</h1>
+
+    <button id="gen_receipt"
+        onclick="setTimeout(function () {
+            document.getElementById('receipt_area').innerHTML =
+            '<p id=receipt_msg>Receipt ready for flat A101</p>';
+        }, 3000)">
+        Generate Receipt
+    </button>
+
+    <div id="receipt_area"></div>
+
+</body>
+</html>
